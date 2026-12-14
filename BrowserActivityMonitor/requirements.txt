@@ -1,0 +1,1 @@
+# Runtime: Python 3.10+ standard library only. For EXE build: pyinstaller>=6.0

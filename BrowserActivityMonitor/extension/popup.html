@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font: 14px Segoe UI, sans-serif; width: 290px; padding: 12px; }
+    button { width: 100%; padding: 9px; margin: 5px 0; cursor: pointer; }
+    #status, #siteStatus { margin: 8px 0; }
+    small { color: #555; line-height: 1.4; display: block; }
+    hr { border: 0; border-top: 1px solid #ddd; margin: 12px 0; }
+  </style>
+</head>
+<body>
+  <b>Browser Activity Monitor</b>
+
+  <div id="siteStatus">Site logging status: checking…</div>
+  <button id="siteOn">Enable site visit logging</button>
+  <button id="siteOff">Disable site visit logging</button>
+
+  <hr>
+
+  <b>Remote dashboard connection</b>
+  <div id="remoteStatus">Remote dashboard: checking…</div>
+  <input id="ingestUrl" type="url" placeholder="https://ingest.example.com/ingest" style="width:96%;padding:7px;margin:4px 0">
+  <input id="deviceToken" type="password" autocomplete="off" placeholder="Device token from dashboard" style="width:96%;padding:7px;margin:4px 0">
+  <button id="saveRemote">Connect this device</button>
+  <button id="clearRemote">Disconnect remote dashboard</button>
+
+  <hr>
+
+  <b>Keyboard test diagnostics</b>
+  <div id="status">Test-field monitoring is off on this tab.</div>
+  <button id="enableKeys">Enable test-field monitoring on this tab</button>
+  <button id="disableKeys">Disable test-field monitoring on this tab</button>
+
+  <small>
+    Site logging stores only hostnames and timestamps while enabled. Keyboard
+    diagnostics only observe explicitly marked test fields. Password/hidden
+    fields and typed values are excluded. Remote upload uses a device token.
+  </small>
+  <script src="popup.js"></script>
+</body>
+</html>
